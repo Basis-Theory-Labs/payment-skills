@@ -1,0 +1,2 @@
+# RelayShield screen-before-vault skill
+Screen a payment counterparty before vaulting or paying. Call RelayShield counterparty-screen for wallet/domain risk and pin-check for payTo/network/asset/amount drift. BLOCK or REVIEW on mismatch, unknown is never safe. PAYG x402 APIs at api.relayshield.net, counterparty-screen $0.10, pin-check $0.02. Corpus 184 marketplaces, 1.03M indicators, 16.5M citations.
